@@ -726,8 +726,8 @@ if it is ever rewritten:
 2. **No magic numbers** — pull them out into named constants
 
 3. **Import ordering** — builtin, external, internal, parent, sibling, index,
-   object, type. No blank lines between groups. Nothing lints for this, so
-   `npm run format` will not sort them.
+   object, type. Alphabetical within a group, with no blank lines between
+   groups. `import/order` enforces this, and `npm run format` sorts them.
 
 4. **Explicit return types** — required for all functions (except test files)
 

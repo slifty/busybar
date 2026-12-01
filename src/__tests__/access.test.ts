@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { explainRefusal, isRefused } from "../access.ts";
-import { configOf } from "../test/config.ts";
 import { describe as describeError } from "../errors.ts";
+import { configOf } from "../test/config.ts";
 
 // busy-lib surfaces a refused request as a plain Error carrying the status.
 const withStatus = (status: number): Error =>

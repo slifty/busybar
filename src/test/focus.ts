@@ -10,9 +10,9 @@ import {
 import { focus } from "../programs/focus/index.ts";
 import { createFakeBar } from "./bar.ts";
 import { sectionOf } from "./config.ts";
-import type { BusyBar } from "@busy-app/busy-lib";
 import type { ProgramContext } from "../program.ts";
 import type { Focus } from "../programs/focus/focus.ts";
+import type { BusyBar } from "@busy-app/busy-lib";
 
 // The tooling the `focus` suites need: a block to reason about, schedules to
 // read, a context to draw with, and a way to ask what ended up on the display.
