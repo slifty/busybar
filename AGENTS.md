@@ -712,8 +712,8 @@ if it is ever rewritten:
 
 ### TypeScript
 
-1. **No default exports** — always use named exports. Nothing lints for this,
-   so it is kept by hand.
+1. **No default exports** — always use named exports. Enforced in
+   `src/` by `import/no-default-export`.
 
    ```typescript
    // Good
@@ -726,8 +726,8 @@ if it is ever rewritten:
 2. **No magic numbers** — pull them out into named constants
 
 3. **Import ordering** — builtin, external, internal, parent, sibling, index,
-   object, type. No blank lines between groups. Nothing lints for this either,
-   so `npm run format` will not sort them.
+   object, type. No blank lines between groups. Nothing lints for this, so
+   `npm run format` will not sort them.
 
 4. **Explicit return types** — required for all functions (except test files)
 
