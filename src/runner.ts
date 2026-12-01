@@ -3,10 +3,10 @@ import { DEFAULT_DRAW_PRIORITY } from "./constants/device.ts";
 import { clearApplication, isPreempted, showError } from "./display.ts";
 import { describe } from "./errors.ts";
 import { watchButtons } from "./input/stream.ts";
-import type { BusyBar } from "@busy-app/busy-lib";
 import type { Config } from "./config/index.ts";
 import type { Button } from "./input/buttons.ts";
 import type { Program, ProgramContext } from "./program.ts";
+import type { BusyBar } from "@busy-app/busy-lib";
 
 // Node exits as soon as nothing is scheduled, and a registered signal handler
 // does not count as scheduled work. A program waiting on its next draw is held

@@ -1,6 +1,6 @@
-import type { BusyBar } from "@busy-app/busy-lib";
 import type { ConfigSection } from "./config/section.ts";
 import type { Button } from "./input/buttons.ts";
+import type { BusyBar } from "@busy-app/busy-lib";
 
 // What a program is handed when it draws.
 interface ProgramContext {

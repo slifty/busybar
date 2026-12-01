@@ -1,4 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { createFakeBar } from "../test/bar.ts";
 import { bytesOf, messageField, numberField } from "../test/protobuf.ts";
 import {
 	OTHER_STUB_PROGRAM_NAME,
@@ -9,7 +10,6 @@ import {
 	stopRun,
 	stubProgram,
 } from "../test/runner.ts";
-import { createFakeBar } from "../test/bar.ts";
 import { fakeSockets } from "../test/socket.ts";
 import type { InputResult } from "../program.ts";
 

@@ -5,9 +5,9 @@ import { join } from "node:path";
 import { MS_PER_SECOND } from "../constants/time.ts";
 import { ALERT_PRIORITY, event } from "../programs/event/index.ts";
 import { sectionOf } from "./config.ts";
-import type { BusyBar } from "@busy-app/busy-lib";
 import type { ProgramContext } from "../program.ts";
 import type { FakeBar } from "./bar.ts";
+import type { BusyBar } from "@busy-app/busy-lib";
 
 // The tooling the `event` suites need: calendars to read, a context to draw
 // with, and a way to ask what ended up on the display.

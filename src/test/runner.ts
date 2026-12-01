@@ -1,9 +1,9 @@
 import { vi } from "vitest";
 import { runPrograms } from "../runner.ts";
 import { configOf } from "./config.ts";
-import type { FakeBar } from "./bar.ts";
 import type { Config } from "../config/index.ts";
 import type { DrawResult, Program } from "../program.ts";
+import type { FakeBar } from "./bar.ts";
 
 // The tooling two suites need to watch the runner work: a program that really
 // draws, a way to start and stop a run, and a way to ask what ended up on
